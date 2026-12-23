@@ -9,10 +9,14 @@
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#c9e3f7">
 <link rel="icon" href="img/icon.png">
+<link rel="alternate" hreflang="en" href="en.html">
 <link rel="stylesheet" href="style.css">
+<script>try { if (localStorage.getItem("masir-lang") === "en") location.replace("en.html" + location.hash); } catch {}</script>
 </head>
 <body>
-<header class="band hero"><div class="in">
+<header class="band hero">
+<nav class="lang" aria-label="زبان / Language"><a href="index.html" lang="fa" data-lang="fa" aria-current="page">فارسی</a><a href="en.html" lang="en" data-lang="en">English</a></nav>
+<div class="in">
   <div class="say">
     <h1>مصی، این اپ فقط برای تو ساخته شده.</h1>
     <p>اسمش مسیره. یه موجود نورانی کوچیک توش زندگی می‌کنه که هر روز یه مدیتیشن و یه کار کوچیک برات آماده می‌کنه و یادش می‌مونه چی رو دوست داری.</p>
@@ -30,6 +34,40 @@
     <figure><div class="ph"><img loading="lazy" src="img/weeks_wish.webp" width="540" height="1200" alt="بخش منیفستیشن با یک خواسته و قدم امروز"></div><figcaption><h3>منیفستیشن</h3>خواسته‌ت رو می‌نویسی، با یه مدیتیشن تصورش می‌کنی و هر روز یه قدم خیلی کوچیک به سمتش برمی‌داری. هر وقت خواستی رهاش می‌کنی.</figcaption></figure>
     <figure><div class="ph"><img loading="lazy" src="img/day1_task.webp" width="540" height="1200" alt="کار امروز برای کریسمس"></div><figcaption><h3>کار امروز</h3>هر روز یه کارت باز می‌کنی و یه کار کوچیک توشه. ۴۷۷ تا کار آماده داره و توی یه سال هیچ‌کدوم تکراری نمی‌شه.</figcaption></figure>
     <figure><div class="ph"><img loading="lazy" src="img/months_keep.webp" width="540" height="1200" alt="بخش یادها با رنگ‌های هفته و کاشی‌ها"></div><figcaption><h3>یادها</h3>رنگ حال روزهات، کاشی‌هات، مدیتیشن‌هایی که نگه داشتی، نوشته‌ها و نشونه‌هات اینجا جمع می‌شن.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band dark" id="tile"><div class="in">
+  <div class="tell">
+    <div>
+      <h2>هر کاشی، یه کلمه از یه روزته</h2>
+      <ol class="how">
+        <li><h3>کار امروز رو انجام می‌دی</h3><p class="soft">مثلاً: از دو جای مختلف خونه به صدای بارون گوش کن.</p></li>
+        <li><h3>یه کلمه ازش می‌نویسی</h3><p class="soft">مسیر می‌پرسه «چی یادت موند؟» و تو مثلاً می‌نویسی «بارون».</p></li>
+        <li><h3>کلمه‌ت کاشی می‌شه</h3><p class="soft">رنگ و نقشش از خود کلمه درمیاد. هر بار همون کلمه رو بنویسی، همون کاشی ساخته می‌شه.</p></li>
+      </ol>
+    </div>
+    <div class="maker">
+      <div id="made" aria-live="polite"></div>
+      <label for="word">یه کلمه بنویس و کاشیش رو ببین</label>
+      <input id="word" type="text" maxlength="24" value="بارون" autocomplete="off" autocapitalize="none" enterkeyhint="done">
+      <p class="small">توی خود اپ هم دقیقاً همین شکلی می‌شه. این کلمه جایی فرستاده یا ذخیره نمی‌شه.</p>
+    </div>
+  </div>
+</div>
+<div id="wall" aria-label="دیواری از کاشی‌ها" data-words="بارون نون زرد سکوت چای پنجره نفس برگ خنده آفتاب موج ماه پرتقال سنگ باد آبی گرما ابر کتاب نمک صبح شمع پرنده دریا سایه گل نور عطر پله آینه لیمو برف کوچه انار فنجون چوب صدف مه خواب خونه نعنا سبز آهنگ راه کفش آسمون دارچین ریشه"></div>
+<div class="in two">
+  <div><h3>چرا کاشی؟</h3><p>یه کاشی تنها فقط یه تیکه کوچیکه. کنار بقیه که بذاریش، یه دیوار می‌شه. توی ایران و پرتغال هم دیوارهای کاشی‌کاری همین‌طوری ساخته شدن، یکی‌یکی.</p></div>
+  <div><h3>قراره چه حسی بهت بده؟</h3><p>که از روزهای معمولی هم یه چیزی می‌مونه. لازم نیست روز مهمی بوده باشه؛ «نون» و «پنجره» هم کاشی می‌شن. یه سال بعد دیوارت رو نگاه می‌کنی و می‌بینی از چه روزهایی ساخته شده. روزی که نیای هم جای خالی نمی‌مونه.</p></div>
+</div></section>
+
+<section class="band mint" id="key"><div class="in key">
+  <div class="real" aria-hidden="true"><span data-tile="مسیر"></span><i></i><i></i><i></i></div>
+  <div>
+    <h2>این کاشی کلید توئه</h2>
+    <p>همراه این هدیه یه کاشی واقعی هم هست که بهش یه برچسب NFC وصله. گوشیت رو بهش نزدیک کن تا مسیر باز بشه.</p>
+    <p>بذارش جایی که هر روز می‌بینیش، مثلاً کنار تخت یا روی میز. این اولین کاشیته. بقیه رو خودت توی اپ با کلمه‌هات می‌سازی.</p>
+    <p class="small">بار اول که اپ هنوز نصب نیست، همین کاشی صفحه دانلود رو باز می‌کنه.</p>
   </div>
 </div></section>
 
@@ -88,7 +126,7 @@
   <div>
     <h2>بعد از دو هفته</h2>
     <p>دیگه یه کم می‌شناسدت.</p>
-    <ul><li>رنگ حال این هفته‌ت رو می‌بینی و روی هر رنگ بزنی، می‌گه اون روز چه حالی داشتی.</li><li>هر کلمه‌ای که برای کار روز نوشتی، یه کاشی با نقش خودش شده.</li><li>می‌دونه کدوم مدیتیشن به دردت خورد و از اون مدل بیشتر پیشنهاد می‌ده.</li><li>شب که بشه، اپ هم شب می‌شه. اگه توی شهرت بارون بیاد، توی اپ هم بارون میاد.</li></ul>
+    <ul><li>رنگ حال این هفته‌ت رو می‌بینی و روی هر رنگ بزنی، می‌گه اون روز چه حالی داشتی.</li><li>اولین کاشی‌های دیوارت ساخته شدن.</li><li>می‌دونه کدوم مدیتیشن به دردت خورد و از اون مدل بیشتر پیشنهاد می‌ده.</li><li>شب که بشه، اپ هم شب می‌شه. اگه توی شهرت بارون بیاد، توی اپ هم بارون میاد.</li></ul>
   </div>
   <div class="shots">
     <figure><div class="ph"><img loading="lazy" src="img/weeks_home.webp" width="540" height="1200" alt="صفحه اول در یک شب بارونی"></div></figure>
@@ -168,7 +206,7 @@
       <li><div><h3>این صفحه رو توی گوشی اندرویدت باز کن و دکمه دانلود رو بزن</h3><p>اندروید ۸ یا جدیدتر لازمه. با وای‌فای راحت‌تره.</p></div></li>
       <li><div><h3>فایل Masir.apk رو باز کن</h3><p>چون از فروشگاه نیومده، اندروید می‌پرسه اجازه نصب از این مرورگر رو می‌دی یا نه. اجازه بده و برگرد.</p></div></li>
       <li><div><h3>«نصب» رو بزن</h3><p>ممکنه Play Protect بخواد اول بررسیش کنه. بذار بررسی کنه و بعد نصب رو ادامه بده.</p></div></li>
-      <li><div><h3>برچسب NFC رو به پشت گوشی نزدیک کن</h3><p>از این به بعد خود اپ رو باز می‌کنه. اگه بار اول پرسید با چی باز بشه، Masir و بعد «همیشه» (Always) رو انتخاب کن.</p></div></li>
+      <li><div><h3>گوشی رو به کاشیت نزدیک کن</h3><p>از این به بعد کاشی خود اپ رو باز می‌کنه. NFC گوشیت باید روشن باشه. اگه بار اول پرسید با چی باز بشه، Masir و بعد «همیشه» (Always) رو انتخاب کن.</p></div></li>
     </ol>
   </div>
   <div class="qr"><svg viewBox="0 0 31 31" role="img" aria-label="کد QR صفحه مسیر" shape-rendering="crispEdges"><path fill="#13203f" d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM14 1h1v1h-1zM15 1h1v1h-1zM16 1h1v1h-1zM20 1h1v1h-1zM21 1h1v1h-1zM23 1h1v1h-1zM24 1h1v1h-1zM25 1h1v1h-1zM26 1h1v1h-1zM27 1h1v1h-1zM28 1h1v1h-1zM29 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM14 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM23 2h1v1h-1zM29 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM16 3h1v1h-1zM23 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM27 3h1v1h-1zM29 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM12 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM23 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM29 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM19 5h1v1h-1zM20 5h1v1h-1zM21 5h1v1h-1zM23 5h1v1h-1zM25 5h1v1h-1zM26 5h1v1h-1zM27 5h1v1h-1zM29 5h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM13 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM23 6h1v1h-1zM29 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM24 7h1v1h-1zM25 7h1v1h-1zM26 7h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM9 8h1v1h-1zM11 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM19 8h1v1h-1zM21 8h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM13 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM21 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM25 9h1v1h-1zM26 9h1v1h-1zM27 9h1v1h-1zM2 10h1v1h-1zM5 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM25 10h1v1h-1zM29 10h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM18 11h1v1h-1zM21 11h1v1h-1zM22 11h1v1h-1zM24 11h1v1h-1zM25 11h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM3 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM9 12h1v1h-1zM14 12h1v1h-1zM16 12h1v1h-1zM19 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM26 12h1v1h-1zM28 12h1v1h-1zM1 13h1v1h-1zM3 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM15 13h1v1h-1zM16 13h1v1h-1zM18 13h1v1h-1zM20 13h1v1h-1zM22 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM18 14h1v1h-1zM19 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM22 14h1v1h-1zM23 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM29 14h1v1h-1zM1 15h1v1h-1zM3 15h1v1h-1zM5 15h1v1h-1zM7 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM12 15h1v1h-1zM13 15h1v1h-1zM19 15h1v1h-1zM21 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM26 15h1v1h-1zM27 15h1v1h-1zM1 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM8 16h1v1h-1zM15 16h1v1h-1zM17 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM25 16h1v1h-1zM28 16h1v1h-1zM2 17h1v1h-1zM4 17h1v1h-1zM7 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM13 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM24 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM1 18h1v1h-1zM3 18h1v1h-1zM8 18h1v1h-1zM11 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM20 18h1v1h-1zM21 18h1v1h-1zM22 18h1v1h-1zM23 18h1v1h-1zM24 18h1v1h-1zM25 18h1v1h-1zM27 18h1v1h-1zM29 18h1v1h-1zM1 19h1v1h-1zM4 19h1v1h-1zM6 19h1v1h-1zM7 19h1v1h-1zM9 19h1v1h-1zM10 19h1v1h-1zM12 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM17 19h1v1h-1zM18 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM1 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM16 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM25 20h1v1h-1zM28 20h1v1h-1zM1 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM5 21h1v1h-1zM7 21h1v1h-1zM8 21h1v1h-1zM9 21h1v1h-1zM10 21h1v1h-1zM11 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM15 21h1v1h-1zM16 21h1v1h-1zM18 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM21 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM29 21h1v1h-1zM9 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM21 22h1v1h-1zM25 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM29 22h1v1h-1zM1 23h1v1h-1zM2 23h1v1h-1zM3 23h1v1h-1zM4 23h1v1h-1zM5 23h1v1h-1zM6 23h1v1h-1zM7 23h1v1h-1zM11 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM23 23h1v1h-1zM25 23h1v1h-1zM26 23h1v1h-1zM27 23h1v1h-1zM1 24h1v1h-1zM7 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM15 24h1v1h-1zM17 24h1v1h-1zM21 24h1v1h-1zM25 24h1v1h-1zM28 24h1v1h-1zM1 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM5 25h1v1h-1zM7 25h1v1h-1zM9 25h1v1h-1zM10 25h1v1h-1zM17 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM22 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM27 25h1v1h-1zM29 25h1v1h-1zM1 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM7 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM14 26h1v1h-1zM15 26h1v1h-1zM16 26h1v1h-1zM18 26h1v1h-1zM19 26h1v1h-1zM26 26h1v1h-1zM27 26h1v1h-1zM1 27h1v1h-1zM3 27h1v1h-1zM4 27h1v1h-1zM5 27h1v1h-1zM7 27h1v1h-1zM9 27h1v1h-1zM11 27h1v1h-1zM14 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM17 27h1v1h-1zM18 27h1v1h-1zM23 27h1v1h-1zM24 27h1v1h-1zM25 27h1v1h-1zM26 27h1v1h-1zM27 27h1v1h-1zM28 27h1v1h-1zM1 28h1v1h-1zM7 28h1v1h-1zM14 28h1v1h-1zM16 28h1v1h-1zM18 28h1v1h-1zM19 28h1v1h-1zM20 28h1v1h-1zM21 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM28 28h1v1h-1zM1 29h1v1h-1zM2 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM5 29h1v1h-1zM6 29h1v1h-1zM7 29h1v1h-1zM9 29h1v1h-1zM12 29h1v1h-1zM13 29h1v1h-1zM15 29h1v1h-1zM16 29h1v1h-1zM20 29h1v1h-1zM22 29h1v1h-1zM24 29h1v1h-1zM27 29h1v1h-1z"/></svg><p>این کد همین صفحه رو روی گوشی باز می‌کنه.</p></div>
@@ -183,5 +221,7 @@
   hear.querySelectorAll('audio').forEach(a => a.setAttribute('aria-label', a.previousElementSibling.textContent));
 }
 </script>
+<script src="tile.js"></script>
+<script src="lang.js"></script>
 </body>
 </html>
