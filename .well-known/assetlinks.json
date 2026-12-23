@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aistudio.invisibleretreat.kxmpzq",
+      "sha256_cert_fingerprints": [
+        "A8:E3:62:B5:31:9F:7A:9A:27:43:BD:AF:AB:08:5A:BD:F7:FE:47:AE:3F:C4:6F:00:C1:57:6E:B1:20:CC:2C:47"
+      ]
+    }
+  }
+]
