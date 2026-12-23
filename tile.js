@@ -17,5 +17,5 @@ function tileSvg(word) {
   for (const e of document.querySelectorAll('[data-tile]')) e.append(tileSvg(e.dataset.tile));
   const wall = document.getElementById('wall'); if (wall) for (const w of wall.dataset.words.split(' ')) { const i = document.createElement('i'); i.title = w; i.append(tileSvg(w)); wall.append(i); }
   const word = document.getElementById('word'), out = document.getElementById('made');
-  if (word) { const draw = () => { const w = word.value.trim().slice(0, 24); out.replaceChildren(...(w ? [tileSvg(w)] : [])); }; word.addEventListener('input', draw); draw(); }
+  if (word) { const draw = () => { const w = (word.value.trim() || word.placeholder).slice(0, 24); out.replaceChildren(...(w ? [tileSvg(w)] : [])); }; word.addEventListener('input', draw); draw(); }
 }

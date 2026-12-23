@@ -18,9 +18,9 @@
 <nav class="lang" aria-label="زبان / Language"><a href="index.html" lang="fa" data-lang="fa" aria-current="page">فارسی</a><a href="en.html" lang="en" data-lang="en">English</a></nav>
 <div class="in">
   <div class="say">
-    <h1>مصی، این اپ فقط برای تو ساخته شده.</h1>
-    <p>اسمش مسیره. یه موجود نورانی کوچیک توش زندگی می‌کنه که هر روز یه مدیتیشن و یه کار کوچیک برات آماده می‌کنه و یادش می‌مونه چی رو دوست داری.</p>
-    <div class="row"><a class="go" href="#install">نصب روی گوشی</a><a class="go pale" href="#parts">اول ببینم چیه</a></div>
+    <h1>مصی، پس کلید رو پیدا کردی!</h1>
+    <p>کاشی اول توی جعبه بود. بقیه‌شون رو توی مسیر با کلمه‌های خودت می‌سازی. اینجا می‌تونی برای حال همین لحظه‌ت یه مدیتیشن پیدا کنی، یا اگه خواستی، از چیزی که توی ذهنته یه مدیتیشن تازه بسازی.</p>
+    <div class="row"><a class="go" href="#install">نصب روی گوشی</a><a class="go pale" href="#make">یه کاشی بسازم</a></div>
     <p class="small">برای گوشی اندروید. رایگان، بدون تبلیغ و بدون ثبت‌نام. فارسی و انگلیسی.</p>
   </div>
   <div class="ph"><img src="img/day1_home.webp" width="540" height="1200" alt="صفحه اول مسیر: موجود نورانی، پیشنهاد امروز و دکمه شروع مدیتیشن"></div>
@@ -39,40 +39,49 @@
 
 <section class="band dark" id="tile"><div class="in">
   <div class="tell">
-    <div>
-      <h2>هر کاشی، یه کلمه از یه روزته</h2>
+    <h2>هر کاشی، یه کلمه از یه روزته</h2>
+    <div class="maker" id="make">
+      <div id="made" aria-live="polite"></div>
+      <label for="word">یه کلمه از امروزت بنویس. چی یادت مونده؟</label>
+      <input id="word" type="text" maxlength="24" placeholder="بارون" dir="auto" autocomplete="off" autocapitalize="none" enterkeyhint="done">
+      <p class="small">توی خود اپ هم دقیقاً همین شکلی می‌شه. کلمه‌ت از این صفحه جایی فرستاده نمی‌شه.</p>
+    </div>
+    <div class="why">
+      <div><h3>چرا کاشی؟</h3><p>یه کاشی تنها فقط یه تیکه کوچیکه. کنار بقیه که بذاریش، یه دیوار می‌شه. توی ایران و پرتغال هم دیوارهای کاشی‌کاری همین‌طوری ساخته شدن، یکی‌یکی.</p></div>
+      <div><h3>قراره چه حسی بهت بده؟</h3><p>که از روزهای معمولی هم یه چیزی می‌مونه. لازم نیست روز مهمی بوده باشه؛ «نون» و «پنجره» هم کاشی می‌شن. یه سال بعد دیوارت رو نگاه می‌کنی و می‌بینی از چه روزهایی ساخته شده. روزی که نیای هم جای خالی نمی‌مونه.</p></div>
+    </div>
+    <details class="fold"><summary><h3>توی اپ چطوری ساخته می‌شه؟</h3></summary>
       <ol class="how">
         <li><h3>کار امروز رو انجام می‌دی</h3><p class="soft">مثلاً: از دو جای مختلف خونه به صدای بارون گوش کن.</p></li>
         <li><h3>یه کلمه ازش می‌نویسی</h3><p class="soft">مسیر می‌پرسه «چی یادت موند؟» و تو مثلاً می‌نویسی «بارون».</p></li>
         <li><h3>کلمه‌ت کاشی می‌شه</h3><p class="soft">رنگ و نقشش از خود کلمه درمیاد. هر بار همون کلمه رو بنویسی، همون کاشی ساخته می‌شه.</p></li>
       </ol>
-    </div>
-    <div class="maker">
-      <div id="made" aria-live="polite"></div>
-      <label for="word">یه کلمه بنویس و کاشیش رو ببین</label>
-      <input id="word" type="text" maxlength="24" value="بارون" autocomplete="off" autocapitalize="none" enterkeyhint="done">
-      <p class="small">توی خود اپ هم دقیقاً همین شکلی می‌شه. این کلمه جایی فرستاده یا ذخیره نمی‌شه.</p>
-    </div>
+    </details>
   </div>
 </div>
 <div id="wall" aria-label="دیواری از کاشی‌ها" data-words="بارون نون زرد سکوت چای پنجره نفس برگ خنده آفتاب موج ماه پرتقال سنگ باد آبی گرما ابر کتاب نمک صبح شمع پرنده دریا سایه گل نور عطر پله آینه لیمو برف کوچه انار فنجون چوب صدف مه خواب خونه نعنا سبز آهنگ راه کفش آسمون دارچین ریشه"></div>
-<div class="in two">
-  <div><h3>چرا کاشی؟</h3><p>یه کاشی تنها فقط یه تیکه کوچیکه. کنار بقیه که بذاریش، یه دیوار می‌شه. توی ایران و پرتغال هم دیوارهای کاشی‌کاری همین‌طوری ساخته شدن، یکی‌یکی.</p></div>
-  <div><h3>قراره چه حسی بهت بده؟</h3><p>که از روزهای معمولی هم یه چیزی می‌مونه. لازم نیست روز مهمی بوده باشه؛ «نون» و «پنجره» هم کاشی می‌شن. یه سال بعد دیوارت رو نگاه می‌کنی و می‌بینی از چه روزهایی ساخته شده. روزی که نیای هم جای خالی نمی‌مونه.</p></div>
-</div></section>
+</section>
 
-<section class="band mint" id="key"><div class="in key">
-  <div class="real" aria-hidden="true"><span data-tile="مسیر"></span><i></i><i></i><i></i></div>
+<section class="band white" id="choose"><div class="in pick">
   <div>
-    <h2>این کاشی کلید توئه</h2>
-    <p>همراه این هدیه یه کاشی واقعی هم هست که بهش یه برچسب NFC وصله. گوشیت رو بهش نزدیک کن تا مسیر باز بشه.</p>
-    <p>بذارش جایی که هر روز می‌بینیش، مثلاً کنار تخت یا روی میز. این اولین کاشیته. بقیه رو خودت توی اپ با کلمه‌هات می‌سازی.</p>
-    <p class="small">بار اول که اپ هنوز نصب نیست، همین کاشی صفحه دانلود رو باز می‌کنه.</p>
+    <h2>مسیر چطور پیشنهاد می‌ده؟</h2>
+    <p>مثلاً یه صبح بارونی توی لیسبون، مسیر از بین مدیتیشن‌های آماده با توجه به ساعت، فصل و هوا یکی رو پیشنهاد می‌ده. اگه بگی کدوم تمرین به دردت خورده، بعداً بیشتر از همون مدل می‌بینی. حال امروزت رو هم خودت می‌گی.</p>
+  </div>
+  <div class="live" id="live">
+    <h2>مدیتیشن زنده · اختیاری</h2>
+    <div class="talk">
+      <b class="tag">مثال فرضی</b>
+      <p class="said">«فردا جلسه دارم. الان توی تختم، ولی تو ذهنم سه بار جلسه رو برگزار کردم!»</p>
+      <p>اگه مدیتیشن زنده رو روشن کنی، هوش مصنوعی گوگل می‌تونه با توجه به همین جمله و سلیقه‌هات، همون موقع یه مدیتیشن تازه برات بنویسه.</p>
+      <p class="small soft">مثلاً ممکنه این‌طوری شروع بشه…</p>
+      <p class="reply">«ببین کجای سرت روی بالش سنگین‌تره. اگه دوباره وسط جلسه پیدات شد، به تماس گوشت با بالش برگرد. جلسه برای فرداست.»</p>
+    </div>
+    <p class="small">اگه همون موقع جوابی از گوگل نیاد، مسیر یکی از مدیتیشن‌های آماده رو پخش می‌کنه.</p>
+    <a href="#shared">چی برای گوگل فرستاده می‌شه؟</a>
   </div>
 </div></section>
 
-<section class="band"><div class="in">
-  <h2>اولین بار که بازش می‌کنی</h2>
+<section class="band"><div class="in"><details class="fold"><summary><h2>اولین بار که بازش می‌کنی</h2></summary>
   <p>حدود دو دقیقه طول می‌کشه. هر سؤالی رو نخواستی رد کن، یا بالای صفحه بزن «معرفی بمونه برای بعد».</p>
   <div class="shots">
     <figure><div class="ph"><img loading="lazy" src="img/a1.webp" width="540" height="1200" alt="خوش‌آمدگویی مسیر"></div><figcaption>با یه خوش‌آمدگویی شروع می‌شه. بزن «بیا تو».</figcaption></figure>
@@ -81,7 +90,7 @@
     <figure><div class="ph"><img loading="lazy" src="img/a4.webp" width="540" height="1200" alt="انتخاب شهر"></div><figcaption>شهرت رو بگو تا هوا و غروب همون‌جا رو بدونه.</figcaption></figure>
     <figure><div class="ph"><img loading="lazy" src="img/a6.webp" width="540" height="1200" alt="سلیقه‌ها"></div><figcaption>بگو چقدر حرف، چقدر سکوت و چه صدایی دوست داری.</figcaption></figure>
   </div>
-</div></section>
+</details></div></section>
 
 <section class="band blue"><div class="in time">
   <div>
@@ -183,8 +192,9 @@
     <div><b>۱۵</b><span>موسیقی که برای همین اپ ساخته شده</span></div>
     <div><b>۱۳</b><span>صدای واقعی طبیعت: بارون، دریا، جنگل، آتیش و پرنده‌ها</span></div>
     <div><b>۱۴</b><span>پس‌زمینه برای ساعت‌ها و هواهای مختلف</span></div>
-    <div><b>۷۵</b><span>آزمایش خودکار که اپ قبل از رسیدن به دستت ازشون رد شده</span></div>
   </div>
+  <p class="one">و همهٔ این‌ها برای یک نفر.<br>صاحب این اپلیکیشن.</p>
+  <details><summary>اطلاعات فنی</summary><ul class="facts"><li>۷۵ آزمایش خودکار که اپ قبل از رسیدن به دستت ازشون رد شده</li><li>برای اندروید ۸ یا جدیدتر</li><li>فایل نصب ۹۳ مگابایته</li></ul></details>
   <details><summary>صداهای طبیعت رو کی ضبط کرده؟</summary><ul id="credits"><li>Canto da Floresta - Light rain in Serrinha do Alambari, Felix BLUME · <a href="https://archive.org/details/aporee_54335_62155">archive.org</a></li><li>Telaya, Veracruz, Mexico - Light Rain, Felix BLUME · <a href="https://archive.org/details/aporee_48133_54753">archive.org</a></li><li>Dekerta 2, Kraków, Poland - (739 UNI) Rain drops on a roof window, Piotrek Zyla · <a href="https://archive.org/details/aporee_51783_60423">archive.org</a></li><li>Lithuania, Pakalniai, light rain on fallen leaves, alas23/sala · <a href="https://archive.org/details/aporee_15551_18103">archive.org</a></li><li>Cascais, Portugal - 1164 Ocean waves from a cliff, Piotrek Zyla · <a href="https://archive.org/details/aporee_64543_74487">archive.org</a></li><li>Waves crashing the shore - Rua da Cotovia, 1990 Sacavém, Portugal - Waves crashing the shore, Carlos Santos · <a href="https://archive.org/details/aporee_49381_56285">archive.org</a></li><li>Targoszów, Poland - (878) Mountain brook, Piotrek Zyla · <a href="https://archive.org/details/aporee_55335_63233">archive.org</a></li><li>Unnamed Road, 5291 Miren, Slovenia - Pine forest in the wind, Bojan Marusic · <a href="https://archive.org/details/aporee_51715_59066">archive.org</a></li><li>The Long Man of Wilmington, South Downs, UK - The Long Man of Wilmington Dawn Chorus, Curtis James · <a href="https://archive.org/details/aporee_53571_61226">archive.org</a></li><li>Oświecenia neighbourhood at dawn - Kraków, Polska - (636) AB Common Blackbird at dawn, Piotrek Zyla · <a href="https://archive.org/details/aporee_49866_56872">archive.org</a></li><li>Cetatuia Park, Klausenburg 400000, Rumänien - Cluj, Cetatuia, evening crickets, Frank Schulte · <a href="https://archive.org/details/aporee_23347_27114">archive.org</a></li><li>Kolonia Mazurska, Mierki, Poland - (853 AB) Fireplace in the woods, Piotrek Zyla · <a href="https://archive.org/details/aporee_54707_62564">archive.org</a></li><li>Vallée des Traouiero, 22730 Trégastel, France - Wind in the trees leaves [Valley Traouïero], Yponomeutaneko ! · <a href="https://archive.org/details/aporee_45007_51137">archive.org</a></li></ul></details>
   <p class="small soft">صدای گوینده، موسیقی و تصویرها با کمک هوش مصنوعی ساخته شدن.</p>
 </div></section>
@@ -193,9 +203,19 @@
   <h2>حرف‌هات پیش خودت می‌مونه</h2>
   <div class="two">
     <div><h3>هیچ‌وقت از گوشیت بیرون نمی‌ره</h3><ul><li>اسمت و تاریخ تولدت</li><li>رنگ حال روزهات</li><li>نوشته‌ها، نشونه‌ها و کلمه‌هات</li></ul><p>کسی که این هدیه رو بهت داده هم هیچ‌کدوم رو نمی‌بینه. هر کدوم رو خواستی، می‌تونی پاک کنی.</p></div>
-    <div><h3>فقط اگه خودت بخوای</h3><ul><li>اگه شهرت رو بگی، اسم شهر و جای تقریبیش برای سرویس هواشناسی فرستاده می‌شه، بدون اسم خودت.</li><li>اگه «مدیتیشن‌های زنده» رو روشن کنی، جمله‌ای که می‌نویسی، حال و هوای همون لحظه، سلیقه‌ها و محدودیت‌هات و عنوان مدیتیشن‌ها و کارهای چند روز آخرت برای هوش مصنوعی گوگل می‌ره تا همون موقع یه مدیتیشن تازه برات بنویسه.</li><li>خواسته‌ت فقط با یه اجازه جدا فرستاده می‌شه.</li></ul></div>
+    <div><h3>فقط اگه خودت بخوای</h3><ul><li>اگه شهرت رو بگی، اسم شهر و جای تقریبیش برای سرویس هواشناسی فرستاده می‌شه، بدون اسم خودت.</li><li id="shared">اگه «مدیتیشن‌های زنده» رو روشن کنی، جمله‌ای که می‌نویسی، حالی که گفتی، جواب‌های کوتاه همون موقع (مثل اینکه کجایی)، ساعت، فصل و هوا، سلیقه‌ها و محدودیت‌هات و عنوان مدیتیشن‌ها و کارهای چند روز آخرت برای هوش مصنوعی گوگل می‌ره. اسم، شهر، تاریخ تولد و نوشته‌هات فرستاده نمی‌شن.</li><li>خواسته‌ت فقط با یه اجازه جدا فرستاده می‌شه.</li></ul></div>
   </div>
   <p>به موقعیت مکانی، میکروفون، دوربین، عکس‌ها و پیام‌هات دسترسی نداره.</p>
+</div></section>
+
+<section class="band mint near" id="key"><div class="in key">
+  <div class="real" aria-hidden="true"><span data-tile="مسیر"></span><i></i><i></i><i></i></div>
+  <div>
+    <h2>این کاشی کلید توئه</h2>
+    <p>همراه این هدیه یه کاشی واقعی هم هست که بهش یه برچسب NFC وصله. گوشیت رو بهش نزدیک کن تا مسیر باز بشه.</p>
+    <p>بذارش جایی که هر روز می‌بینیش، مثلاً کنار تخت یا روی میز. این اولین کاشیته. بقیه رو خودت توی اپ با کلمه‌هات می‌سازی.</p>
+    <p class="small">بار اول که اپ هنوز نصب نیست، همین کاشی صفحه دانلود رو باز می‌کنه.</p>
+  </div>
 </div></section>
 
 <section class="band mint" id="install"><div class="in get">
